@@ -1,0 +1,26 @@
+[
+  {
+    "id": "class-a",
+    "course": "science-m",
+    "venues": [
+      "hall-a",
+      "hall-b"
+    ],
+    "activity": "general",
+    "size": 1,
+    "opens_at": 35,
+    "starts_at": 66,
+    "confirm_by": 63
+  },
+  {
+    "id": "class-b",
+    "course": "hike-m",
+    "venues": [
+      "hall-a"
+    ],
+    "activity": "outdoor",
+    "size": 2,
+    "opens_at": 36,
+    "starts_at": 69
+  }
+]

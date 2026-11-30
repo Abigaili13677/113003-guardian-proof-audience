@@ -1,0 +1,47 @@
+[
+  {
+    "id": "youth",
+    "person": "kid-7",
+    "issuer": "school-a",
+    "age_bracket": "youth",
+    "self_confirm_from": 56,
+    "verified_at": 20
+  },
+  {
+    "id": "adult",
+    "person": "kid-7",
+    "issuer": "school-a",
+    "age_bracket": "self-consent",
+    "verified_at": 56
+  },
+  {
+    "id": "hold-a",
+    "person": "kid-7",
+    "guardian": "g1",
+    "scope": [
+      "general",
+      "outdoor"
+    ],
+    "until": 70
+  },
+  {
+    "id": "hold-review",
+    "person": "kid-7",
+    "guardian": "g1",
+    "scope": [
+      "outdoor"
+    ],
+    "state": "contested",
+    "at": 47
+  },
+  {
+    "id": "next",
+    "person": "kid-8",
+    "issuer": "community-b",
+    "age_bracket": "youth",
+    "guardian": "g2",
+    "scope": [
+      "general"
+    ]
+  }
+]

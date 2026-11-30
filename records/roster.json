@@ -1,0 +1,30 @@
+[
+  {
+    "id": "intent-a",
+    "course": "science-m",
+    "person": "kid-7",
+    "via": "hall-a",
+    "submitted_at": 36
+  },
+  {
+    "id": "intent-b",
+    "course": "science-m",
+    "person": "kid-7",
+    "via": "hall-b",
+    "submitted_at": 37
+  },
+  {
+    "id": "waiting",
+    "course": "science-m",
+    "person": "kid-8",
+    "by": "g2",
+    "at": 41
+  },
+  {
+    "id": "old-use",
+    "course": "past-lab",
+    "person": "kid-7",
+    "confirmed_by": "g1",
+    "attended_at": 29
+  }
+]
